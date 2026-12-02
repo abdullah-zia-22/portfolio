@@ -16,6 +16,7 @@ def get_projects():
 def get_featured_projects():
     featured_names = [
         'CLARA — AI-Powered Recruitment and Candidate Assessment Platform',
+        'YouTube Playlist RAG — AI-Powered Playlist Search and Question Answering',
         'Sentimantle — Hotel Review Intelligence Platform',
         'Gift Marketplace',
     ]
